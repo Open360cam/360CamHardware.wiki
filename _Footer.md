@@ -1,1 +1,1 @@
-![360cam](<blockquote class="imgur-embed-pub" lang="en" data-id="HCc8tF9"><a href="//imgur.com/HCc8tF9">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](http://i.imgur.com/HCc8tF9.jpg)
