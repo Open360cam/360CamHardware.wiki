@@ -1,6 +1,6 @@
 ## Design concepts we have explored and or tried
 
-1. iPhone Fish Eye lens attachment, such as [ModMyPi](http://www.modmypi.com/raspberry-pi/camera/magnetic-fisheye-lens)
+1. iPhone Fish Eye lens attachment, such as [ModMyPi](http://www.modmypi.com/raspberry-pi/camera/magnetic-fisheye-lens) or Super Fisheye 235 shown below.
 2. [Raspberry Pi Camera lens modification ](http://wiki.raspberrytorte.com/index.php?title=Camera_Module_Lens_Modifcation)
 3. [Arducam's OV5647](http://www.amazon.com/Arducam-LS-40180-Fisheye-M12x0-5-Raspberry/dp/B013JWEGJQ?ie=UTF8&psc=1&ref_=redir_mobile_desktop&ref_=ya_aw_od_pi) with [LS-40180](http://www.uctronics.com/ls-40180-fish-eye-lens-105mm-focal-length-for-raspberry-pi-camera-board-p-2074l.html) 1.05mm M12 Fisheye Lens
 4. [Arducam's multi camera adapter](http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/)
