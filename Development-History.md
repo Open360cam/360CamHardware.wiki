@@ -12,4 +12,4 @@ None of these panned out as viable or high enough quality. We kept at it, arrive
 Development Graveyard:
 ![Development Graveyard](http://i.imgur.com/BSmO69p.jpg)
 
-From left to right: iPhone style fisheye lens(tried on Rpi camera), "2MP" web cam, prototype mount concepts, two DS13F108IRM12 1.08mm 190 degree Fisheye lenses from DayOptics.
+From left to right: iPhone style fisheye lens(tried on Rpi camera), "2MP" web cam, prototype mount concepts, 2 low cost DS13F108IRM12 1.08mm 190 degree Fisheye lenses from DayOptics.
