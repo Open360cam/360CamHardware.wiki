@@ -1,1 +1,0 @@
-![Development Graveyard](http://i.imgur.com/BSmO69p.jpg)
