@@ -1,4 +1,4 @@
-One of the key design parameters in a two camera, full 360 degree spherical design is the lens FOV and image circle diameter. 
+One of the key design parameters in a two camera, **full 360** degree design is the lens FOV and image circle diameter. 
 
 The FOV of the fisheye lens must be at least 190 degrees, preferably 220 degrees in order to achieve adequate overlap at the edges of the field of view.
 
