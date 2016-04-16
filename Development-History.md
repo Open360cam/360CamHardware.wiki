@@ -7,3 +7,6 @@
 5. [Cheapo "2mp" web cam](http://www.amazon.com/gp/product/B00OZLVSTW?refRID=E53PSZGSQHTX4V46BT1C&ref_=pd_rhf_sc_p_img_1)
 
 None of these panned out as viable or high enough quality. We kept at it, arrived at the solution presented in this repository.
+
+Development Graveyard:
+![Development Graveyard](http://i.imgur.com/BSmO69p.jpg)
