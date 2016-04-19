@@ -6,7 +6,7 @@
 Images captured using 180 degree stock lens
 * Images captured at full resolution (2592x1944)
 * Focus not optimized (plan to makes some code for focusing in the field) 
-* Images captured using this code
+* Images captured using this [this code](https://github.com/Open360cam/360CamCode/blob/master/FullSizeSnapShot.py)
 
 When viewed at full resolution, you can make out the limitations of this lens:
 * Quite a lot of flair
@@ -26,7 +26,7 @@ When viewed at full resolution, you can make out the limitations of this lens:
 
 ### Camera 1 using 220 degree 1.17mm fl lens PN: DS13F117M12 from DayOptics
 
-This lens does not have an IR filter, the white balance on the chip was not adjusted and thus the image color is wrong.
+This lens does not have an IR filter, the white balance on the chip was not adjusted and thus the image color is wrong. This lens also has some lens flair, may be worse when the sun is right at the edge of the field of view.
 
 ![Cam1 220 degree 1.17mm fl lens](http://i.imgur.com/JRHatRrm.jpg)
 
