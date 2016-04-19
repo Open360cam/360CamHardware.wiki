@@ -3,7 +3,8 @@
 ![](http://i.imgur.com/9lv8rzXm.jpg)
 ![](http://i.imgur.com/pooocH9m.jpg)
 
-Images captured using 180 degree stock lens
+**This was the first field test of the V0.2 prototype. First, 2 camera images where captured using the 180 degree stock lens. Then one was replaced with the 220 DS13F117M12 from DayOptics for comparison.**
+
 * Images captured at full resolution (2592x1944)
 * Focus not optimized (plan to makes some code for focusing in the field) 
 * Images captured using this [this code](https://github.com/Open360cam/360CamCode/blob/master/FullSizeSnapShot.py)
