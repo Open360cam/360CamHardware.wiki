@@ -4,6 +4,13 @@ April 17th 2016
 ![](http://i.imgur.com/pooocH9m.jpg)
 
 Images captured using 180 degree stock lens
+* Images captured at full resolution (2592x1944)
+* Focus not optimized (plan to makes some code for focusing in the field) 
+* Images captured using this code
+
+When viewed at full resolution, you can make out the limitations of this lens:
+* Quite a lot of flair
+* Marginal edge performance
 
 Camera 0
 
