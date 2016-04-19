@@ -1,4 +1,4 @@
-April 17th 2016
+# April 17th 2016
 
 ![](http://i.imgur.com/9lv8rzXm.jpg)
 ![](http://i.imgur.com/pooocH9m.jpg)
@@ -12,14 +12,22 @@ When viewed at full resolution, you can make out the limitations of this lens:
 * Quite a lot of flair
 * Marginal edge performance
 
-Camera 0
+### Camera 0
 
 ![Cam0_Stock180degLens](http://i.imgur.com/ZwVLw75m.jpg)
 
 [Full size image](http://imgur.com/ZwVLw75)
 
-Camera 1
+### Camera 1
 
 ![](http://i.imgur.com/HDBUnVHm.jpg)
 
 [Full size image](http://imgur.com/HDBUnVH)
+
+### Camera 1 using 220 degree 1.17mm fl lens PN: DS13F117M12 from DayOptics
+
+This lens does not have an IR filter, the white balance on the chip was not adjusted and thus the image color is wrong.
+
+![Cam1 220 degree 1.17mm fl lens](http://i.imgur.com/JRHatRrm.jpg)
+
+[Full size image](http://imgur.com/JRHatRr)
