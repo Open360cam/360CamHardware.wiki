@@ -6,6 +6,7 @@
 * Created with the free version of [PTGui](https://www.ptgui.com)
 * Can be viewed using PTview, google street view app or other 360 spherical viewers
 ![](http://i.imgur.com/FxKGasV.jpg)
+Download image here: http://imgur.com/FxKGasV
 
 Raw input images
 
