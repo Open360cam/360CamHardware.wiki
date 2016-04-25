@@ -1,3 +1,19 @@
+# April 23rd 2016
+
+## First spherical panorama:
+* Camera white balance is off due to no IR filte on lens
+* This was created using 2 images captured with a 180 degree rotation (I only have 1 of the DS13F117M12 220 degree lenses currently)
+* Created with the free version of [PTGui](https://www.ptgui.com)
+* Can be viewed using PTview, google street view app or other 360 spherical viewers
+![](http://i.imgur.com/FxKGasV.jpg)
+
+Raw input images
+
+![](http://i.imgur.com/qB722AIm.jpg)
+
+![](http://i.imgur.com/sTKMDFem.jpg)
+
+
 # April 17th 2016
 
 ![](http://i.imgur.com/9lv8rzXm.jpg)
