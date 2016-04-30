@@ -6,7 +6,8 @@
 * Can be viewed using PTview, google street view app or other 360 spherical viewers
 * Taken with the [LS-40180](http://www.uctronics.com/ls-40180-fish-eye-lens-105mm-focal-length-for-raspberry-pi-camera-board-p-2074l.html) fisheye (lower quality, but has an IR filter so color is correct)
 ![](http://i.imgur.com/TNTswUM.jpg)
-Download full image here: http://imgur.com/TNTswUM
+
+[View on Google Stree View](https://www.google.com/maps/@43.8062169,-70.2512689,3a,90y,332.7h,82.47t/data=!3m7!1e1!3m5!1s-5MO35BMW5HE%2FVyUo9E1VHvI%2FAAAAAAAAHNw%2FE2HV6cnC8mYH1FQPFqYaJbeJtALE0PSlgCLIB!2e4!3e12!7i2172!8i1086)      or download full image here: http://imgur.com/TNTswUM
 
 
 * Taken with the 1.17mm 220 degree lens DS13F117M12 from Day Optics
