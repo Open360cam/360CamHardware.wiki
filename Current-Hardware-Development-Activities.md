@@ -5,7 +5,7 @@ To Do:
 * Determine next version (0.3) spec: 8mp or 5 mp 
 * Order and test 1/4-20 thread insert 
 
-In Progressive:
+In Progress:
 * Get full 8 mp image capture working 
 * Capture panoramic images with new 8mp Sony sensor
 
